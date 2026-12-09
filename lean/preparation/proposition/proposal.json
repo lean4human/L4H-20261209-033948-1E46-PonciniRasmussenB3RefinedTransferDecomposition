@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "for every $n\\ge3$",
+      "id": "generic-domain",
+      "lean_fragment": "∀ n : ℕ, 3 ≤ n → ∃! data : ℂ[X] × PonciniNumerators n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Let $T_n(u,\\beta)$ be the double-row operator (4.27) with $R(u)=\\mathbf 1_2+ue$ and both boundary operators equal to $\\mathbf 1_1$.",
+      "id": "diagram-operators",
+      "lean_fragment": "ponciniTangle (ponciniTransferEdges state) (fun p => (p, if p.1 then 2 else 0)) b diagram",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\bigl[\\beta U_n(x/2)+2U_{n-1}(x/2)\\bigr]\\mathbf1_n\n+(\\beta^2+2\\beta x+4)\n\\left(x^{n-3}\\bigl[(\\beta-x)h_0+h_0^2\\bigr]",
+      "id": "scalar-and-fixed-term",
+      "lean_fragment": "(1 + u ^ 2) ^ (n - 3) *",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The monic $f_{n,0}$ is the common denominator in the $u^*=0$ clause of Conjecture 4.19.",
+      "id": "denominator",
+      "lean_fragment": "f.Monic ∧ ∃ a : Fin (ponciniDegree n - 1) → Polynomial ℂ[X]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\sum_{i=1}^{c_n-1}\\sum_{k=0}^{n-4}a_{i,k}(\\beta)x^k h_0^i",
+      "id": "bounded-remainder",
+      "lean_fragment": "Fin (n.choose (n / 2) - 1) → Fin (n - 3) → ℂ[X]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "At each complex root of $f_{n,0}$ at least one $a_{i,k}$ must be nonzero.",
+      "id": "uniqueness-and-root-condition",
+      "lean_fragment": "(∀ b : ℂ, f.eval b = 0 → ∃ i k, (a i k).eval b ≠ 0) ∧",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-a5fb9d00672e771bbc42b5e312d14210360dd7a4",
+  "reading": {
+    "en": {
+      "contribution": "Conjecture B.3 prescribes the leading crossing-symmetric term and a unique reduced remainder of bounded spectral degree.",
+      "credit": "Xavier Poncini and Jørgen Rasmussen first state the same conjecture in arXiv:2206.14462v1, 29 June 2022, Conjecture A.3, (A.23), p. 37. The fixed v2 calls it B.3 and reports n=3,4,5,6, with coefficients for n=4,5 in (B.25)–(B.43).",
+      "motivation": "The Temperley–Lieb loop model asks when a commuting transfer operator is a polynomial in the standard Hamiltonian.",
+      "statement": "Does $\\widetilde T_n(x)$ admit a unique decomposition, for every $n\\ge3$, of the form\n$$\n\\widetilde T_n(x)=\n\\bigl[\\beta U_n(x/2)+2U_{n-1}(x/2)\\bigr]\\mathbf1_n\n+(\\beta^2+2\\beta x+4)\n\\left(x^{n-3}\\bigl[(\\beta-x)h_0+h_0^2\\bigr]\n+\\frac{1}{f_{n,0}(\\beta)}\\sum_{i=1}^{c_n-1}\\sum_{k=0}^{n-4}a_{i,k}(\\beta)x^k h_0^i\\right)?\n$$\nThe $a_{i,k}$ belong to $\\mathbb C[\\beta]$. At each complex root of $f_{n,0}$ at least one $a_{i,k}$ must be nonzero. For $n=3$ the inner sum is empty.\n\nThe monic $f_{n,0}$ is the common denominator in the $u^*=0$ clause of Conjecture 4.19. If $d$ is the degree of the generic minimal polynomial of $h_0$ and $[m]_z=\\sum_{j=0}^{m-1}z^j$, it is specified by\n$$\nT_n(u,\\beta)=(\\beta[n+1]_{u^2}+2u[n]_{u^2})\\mathbf1_n\n+\\frac{u(\\beta+2u)(2+\\beta u)}{f_{n,0}(\\beta)}\n\\sum_{i=1}^{d-1}b_i(u,\\beta)h_0^i,\n$$\nwhere $b_i\\in\\mathbb C[u,\\beta]$ and at each root $\\beta_r$ of $f_{n,0}$ at least one $b_i(u,\\beta_r)$ is nonzero as a polynomial in $u$.",
+      "title": "Poncini–Rasmussen Conjecture B.3 on the refined Temperley–Lieb transfer decomposition"
+    },
+    "zh": {
+      "contribution": "猜想 B.3 指定交叉对称谱变量下的首项，并要求有界谱次数的余项具有唯一的既约表示。",
+      "credit": "Xavier Poncini 与 Jørgen Rasmussen 于 2022 年 6 月 29 日在 arXiv v1 猜想 A.3（A.23）提出同一命题。2023 年的 v2 编为 B.3，报告验证了 n=3,4,5,6。",
+      "motivation": "Temperley–Lieb 环模型的多项式可积性涉及能否用标准哈密顿量的幂表示转移算子。",
+      "statement": "对每个 $n\\ge3$，$\\widetilde T_n(x)$ 是否具有下列形式的唯一分解？\n$$\n\\widetilde T_n(x)=\n\\bigl[\\beta U_n(x/2)+2U_{n-1}(x/2)\\bigr]\\mathbf1_n\n+(\\beta^2+2\\beta x+4)\n\\left(x^{n-3}\\bigl[(\\beta-x)h_0+h_0^2\\bigr]\n+\\frac{1}{f_{n,0}(\\beta)}\\sum_{i=1}^{c_n-1}\\sum_{k=0}^{n-4}a_{i,k}(\\beta)x^k h_0^i\\right).\n$$\n各 $a_{i,k}$ 均属于 $\\mathbb C[\\beta]$。对于 $f_{n,0}$ 的每个复根，至少一个 $a_{i,k}$ 在该点非零。当 $n=3$ 时内层和为空。\n\n这里的首一多项式 $f_{n,0}$ 为猜想 4.19 中 $u^*=0$ 一支的公共分母。设 $d$ 为 $h_0$ 在不定参数下的最小多项式次数，且 $[m]_z=\\sum_{j=0}^{m-1}z^j$。该分母由下式确定\n$$\nT_n(u,\\beta)=(\\beta[n+1]_{u^2}+2u[n]_{u^2})\\mathbf1_n\n+\\frac{u(\\beta+2u)(2+\\beta u)}{f_{n,0}(\\beta)}\n\\sum_{i=1}^{d-1}b_i(u,\\beta)h_0^i,\n$$\n其中 $b_i\\in\\mathbb C[u,\\beta]$，且对 $f_{n,0}$ 的每个根 $\\beta_r$，至少一个 $b_i(u,\\beta_r)$ 作为 $u$ 的多项式非零。",
+      "title": "Poncini–Rasmussen 猜想 B.3（Temperley–Lieb 转移算子的精细分解）"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-033948-1E46-PonciniRasmussenB3RefinedTransferDecomposition",
+  "review_scope": {
+    "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+    "correspondence": {
+      "conclusion": "Exactly one normalized coefficient family gives the fixed term and the bounded double sum in (B.23).",
+      "correspondence": "Use (4.37), then clear fₙ,₀ and compare complex evaluations for every diagram. The transformation is injective by the highest Laurent exponent.",
+      "definitions": "Diagram multiplication, both transfer rows and identity boundaries follow (4.25)–(4.27). The generator Hamiltonian is (4.69). The reduced denominator uses (4.87).",
+      "hypotheses": "All n≥3 and indeterminate β. Compare polynomial coordinates after clearing the denominator.",
+      "reviewer": "site-review-EcMNi5zpHEmTbaJcfUCVhzwmKzw8Sebj6y94P93CEME",
+      "scope": "The complete h₀ refinement B.3. The two-branch 4.19 has no fixed term or corresponding restriction on the remainder, and B.4 uses the other Hamiltonian.",
+      "source_statement": "Poncini and Rasmussen, arXiv:2206.14462v2, Appendix B.3, (B.23), pp. 38–39"
+    },
+    "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+    "domains": "The generic algebra is over ℂ(β). The cleared polynomial identities are tested over ℂ in β and u and on the full diagram basis.",
+    "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+    "preparer": "site-publication-a5fb9d00672e771bbc42b5e312d14210360dd7a4",
+    "reviewer": "site-review-EcMNi5zpHEmTbaJcfUCVhzwmKzw8Sebj6y94P93CEME",
+    "source_sha256": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5",
+    "target_digest": "5246e421a50f34ae28b1941e669337febe4a79f79c89f187fa7317777362237d"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Xavier Poncini",
+      "Jørgen Rasmussen"
+    ],
+    "locator": "Appendix B.3, pp. 38–39, Conjecture B.3, (B.23) and its denominator and root condition.",
+    "path": "README.md",
+    "prior_credit": "Poncini and Rasmussen state (B.23) and report verifying it for n = 3, 4, 5, 6. They list the coefficients for n = 4 and 5 in (B.25)–(B.43).",
+    "revision": "a5fb9d00672e771bbc42b5e312d14210360dd7a4",
+    "sha256": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5"
+  },
+  "source_digest": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5",
+  "sources": {
+    "README.md": {
+      "sha256": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Algebra.Polynomial.Eval.Defs\nimport Mathlib.Algebra.Polynomial.Degree.Defs\nimport Mathlib.Analysis.Complex.Basic\nimport Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Quotient\nimport Mathlib.Data.Nat.Choose.Basic\n\nopen scoped BigOperators Polynomial\n\n/-- The top (false) and bottom (true) edge of a rectangular diagram. -/\nabbrev PonciniBoundary (n : ℕ) := Bool × Fin n\n\n/-- Index the diagram coordinates by boundary connectivity relations. -/\nabbrev PonciniDiagram (n : ℕ) := Set (PonciniBoundary n × PonciniBoundary n)\n\ndef ponciniComponents {V : Type} (edges : V → V → Prop) : Setoid V where\n  r := Relation.EqvGen edges\n  iseqv := ⟨Relation.EqvGen.refl, fun h => Relation.EqvGen.symm _ _ h,\n    fun h₁ h₂ => Relation.EqvGen.trans _ _ _ h₁ h₂⟩\n\n/-- The coefficient of one diagram in a resolved tangle. Each connected component\n    disjoint from the boundary contributes one loop fugacity. -/\nnoncomputable def ponciniTangle {V : Type} [Fintype V] {n : ℕ}\n    (edges : V → V → Prop) (boundary : PonciniBoundary n → V)\n    (b : ℂ) (diagram : PonciniDiagram n) : ℂ := by\n  classical\n  let conn := ponciniComponents edges\n  letI : Fintype (Quotient conn) := Fintype.ofFinite _\n  exact if diagram = {p | conn.r (boundary p.1) (boundary p.2)} then\n    b ^ (Finset.univ.filter fun c : Quotient conn => ∀ v, Quotient.mk conn (boundary v) ≠ c).card\n  else 0\n\n/-- Stack generators specified by a word. Their cap and cup use columns i and i+1.\n    Consecutive generators share the vertices along their glued edge. -/\ndef ponciniWordEdges {n k : ℕ} (word : Fin k → Fin (n - 1))\n    (v w : Fin (k + 1) × Fin n) : Prop :=\n  ∃ r : Fin k,\n    let i := (word r).val\n    (v.1 = w.1 ∧ (v.1 = r.castSucc ∨ v.1 = r.succ) ∧ v.2.val = i ∧ w.2.val = i + 1) ∨\n    (v.1 = r.castSucc ∧ w.1 = r.succ ∧ v.2 = w.2 ∧ v.2.val ≠ i ∧ v.2.val ≠ i + 1)\n\n/-- The diagram coordinate of h₀^k for h₀ = −∑ eᵢ, as in (4.69).\n    The empty stack has the identity connectivity and no closed loops. -/\nnoncomputable def ponciniPower (n k : ℕ) (b : ℂ) (diagram : PonciniDiagram n) : ℂ :=\n  (-1 : ℂ) ^ k * ∑ word : Fin k → Fin (n - 1),\n    ponciniTangle (ponciniWordEdges word)\n      (fun p => (if p.1 then Fin.last k else 0, p.2)) b diagram\n\n/-- Ports 0, 1, 2, 3 of an R-element are north, east, south, west.\n    The marked corners are northwest in the upper row and southwest in the lower row. -/\ndef ponciniTransferEdges {n : ℕ} (state : PonciniBoundary n → Bool)\n    (v w : PonciniBoundary n × Fin 4) : Prop :=\n  (v.1 = w.1 ∧\n    if v.1.1 = state v.1 then\n      (v.2 = 0 ∧ w.2 = 3) ∨ (v.2 = 2 ∧ w.2 = 1)\n    else (v.2 = 0 ∧ w.2 = 1) ∨ (v.2 = 2 ∧ w.2 = 3)) ∨\n  (v.1.1 = w.1.1 ∧ v.1.2.val + 1 = w.1.2.val ∧ v.2 = 1 ∧ w.2 = 3) ∨\n  (v.1.1 = false ∧ w.1.1 = true ∧ v.1.2 = w.1.2 ∧\n    ((v.2 = 2 ∧ w.2 = 0) ∨\n     (v.1.2.val = 0 ∧ v.2 = 3 ∧ w.2 = 3) ∨\n     (v.1.2.val + 1 = n ∧ v.2 = 1 ∧ w.2 = 1)))\n\n/-- Expand the double row (4.27) using (4.26). True chooses the u e summand;\n    false chooses the identity summand. The two side arcs are the identity boundaries. -/\nnoncomputable def ponciniTransfer (n : ℕ) (b u : ℂ) (diagram : PonciniDiagram n) : ℂ :=\n  ∑ state : PonciniBoundary n → Bool,\n    u ^ (Finset.univ.filter fun p => state p = true).card *\n      ponciniTangle (ponciniTransferEdges state) (fun p => (p, if p.1 then 2 else 0)) b diagram\n\n/-- u^n times β U_n(x/2) + 2 U_{n−1}(x/2) at x = u + u⁻¹. -/\nnoncomputable def ponciniScalar (n : ℕ) (b u : ℂ) (diagram : PonciniDiagram n) : ℂ :=\n  (b * (∑ j ∈ Finset.range (n + 1), u ^ (2 * j)) +\n    2 * u * (∑ j ∈ Finset.range n, u ^ (2 * j))) * ponciniPower n 0 b diagram\n\nnoncomputable def ponciniFactor (b u : ℂ) : ℂ := u * (b + 2 * u) * (2 + b * u)\n\n/-- Least degree of a nonzero generic annihilator of h₀. Clearing denominators\n    gives polynomial coefficients in β and preserves the degree in h₀. -/\nnoncomputable def ponciniDegree (n : ℕ) : ℕ :=\n  sInf {d : ℕ | ∃ p : Fin (d + 1) → ℂ[X], p (Fin.last d) ≠ 0 ∧\n    ∀ (b : ℂ) (D : PonciniDiagram n),\n      ∑ i, (p i).eval b * ponciniPower n i.val b D = 0}\n\n/-- Denominator specified by the u*=0 clause of (4.87), in lowest terms.\n    Equality is polynomial equality after clearing the denominator. -/\ndef PonciniDenominator (n : ℕ) (f : ℂ[X]) : Prop :=\n  f.Monic ∧ ∃ a : Fin (ponciniDegree n - 1) → Polynomial ℂ[X],\n    (∀ b : ℂ, f.eval b = 0 → ∃ i, Polynomial.map (Polynomial.evalRingHom b) (a i) ≠ 0) ∧\n    ∀ (b u : ℂ) (D : PonciniDiagram n),\n      f.eval b * (ponciniTransfer n b u D - ponciniScalar n b u D) =\n        ponciniFactor b u * ∑ i, ((a i).eval (Polynomial.C u)).eval b *\n          ponciniPower n (i.val + 1) b D\n\n/-- The homogenized fixed term inside the parentheses in (B.23), after the\n    factor u(β+2u)(2+βu) has been extracted. -/\nnoncomputable def ponciniFixed (n : ℕ) (b u : ℂ) (D : PonciniDiagram n) : ℂ :=\n  (1 + u ^ 2) ^ (n - 3) *\n    ((b * u - (1 + u ^ 2)) * ponciniPower n 1 b D + u * ponciniPower n 2 b D)\n\nabbrev PonciniNumerators (n : ℕ) :=\n  Fin (n.choose (n / 2) - 1) → Fin (n - 3) → ℂ[X]\n\n/-- Poncini–Rasmussen, Conjecture B.3, with (B.23) homogenized via (4.37).\n    The coefficient family at n=3 has an empty spectral-index range. -/\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 3 ≤ n → ∃! data : ℂ[X] × PonciniNumerators n,\n    let (f, a) := data\n    PonciniDenominator n f ∧\n    (∀ b : ℂ, f.eval b = 0 → ∃ i k, (a i k).eval b ≠ 0) ∧\n    ∀ (b u : ℂ) (D : PonciniDiagram n),\n      f.eval b * (ponciniTransfer n b u D - ponciniScalar n b u D) =\n        ponciniFactor b u *\n          (f.eval b * ponciniFixed n b u D +\n            ∑ i, ∑ k, (a i k).eval b * u ^ (n - 2 - k.val) * (1 + u ^ 2) ^ k.val *\n              ponciniPower n (i.val + 1) b D)\n",
+    "state": "preparing",
+    "target_digest": "5246e421a50f34ae28b1941e669337febe4a79f79c89f187fa7317777362237d"
+  },
+  "target_id": "proposition"
+}
