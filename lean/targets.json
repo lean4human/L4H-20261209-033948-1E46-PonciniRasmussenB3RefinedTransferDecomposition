@@ -24,6 +24,30 @@
           "value": "该猜想确定交叉对称谱变量下的首项，并要求以标准哈密顿量的幂表示的余项具有唯一的归一化形式。"
         }
       },
+      "review": {
+        "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+        "correspondence": {
+          "conclusion": "Exactly one normalized coefficient family gives the fixed term and the bounded double sum in (B.23).",
+          "correspondence": "Use (4.37), then clear fₙ,₀ and compare complex evaluations for every diagram. The transformation is injective by the highest Laurent exponent.",
+          "definitions": "Diagram multiplication, both transfer rows and identity boundaries follow (4.25)–(4.27). The generator Hamiltonian is (4.69). The reduced denominator uses (4.87).",
+          "hypotheses": "All n≥3 and indeterminate β. Compare polynomial coordinates after clearing the denominator.",
+          "reviewer": "site-review-EcMNi5zpHEmTbaJcfUCVhzwmKzw8Sebj6y94P93CEME",
+          "scope": "The complete h₀ refinement B.3. The two-branch 4.19 has no fixed term or corresponding restriction on the remainder, and B.4 uses the other Hamiltonian.",
+          "source_statement": "Poncini and Rasmussen, arXiv:2206.14462v2, Appendix B.3, (B.23), pp. 38–39"
+        },
+        "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "The generic algebra is over ℂ(β). The cleared polynomial identities are tested over ℂ in β and u and on the full diagram basis.",
+        "evidence": {
+          "audit_sha256": "768ce15f6c3fd9d1be1517e2dd2579137fecdc3dc99612d3ef0e96704c333c32",
+          "owner_pull_request": 1,
+          "proposal_sha256": "146f0ecfee0900b5abc6a4508d2583968f97d00f3fe532c88de3d7acdc86e417"
+        },
+        "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+        "preparer": "site-publication-a5fb9d00672e771bbc42b5e312d14210360dd7a4",
+        "reviewer": "site-review-EcMNi5zpHEmTbaJcfUCVhzwmKzw8Sebj6y94P93CEME",
+        "source_sha256": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5",
+        "target_digest": "5246e421a50f34ae28b1941e669337febe4a79f79c89f187fa7317777362237d"
+      },
       "source": {
         "authors": [
           "Xavier Poncini",
@@ -35,7 +59,7 @@
         "revision": "a5fb9d00672e771bbc42b5e312d14210360dd7a4",
         "sha256": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5246e421a50f34ae28b1941e669337febe4a79f79c89f187fa7317777362237d"
     }
   }
