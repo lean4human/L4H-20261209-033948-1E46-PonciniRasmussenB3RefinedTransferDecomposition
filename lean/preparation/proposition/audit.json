@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+      "clause": "generic-domain",
+      "conclusion": "The normalized decomposition and its uniqueness are asserted at each n.",
+      "definitions": "Complex polynomial coordinates recover the identities over ℂ(β) by polynomial identity.",
+      "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "The size bound is exactly n≥3. No generic-spectrum or simple-root hypothesis is added.",
+      "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+      "quantifiers": "Every integer n≥3; u and fugacity are universally evaluated over ℂ in the equivalent cleared identities.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen first state the same conjecture in arXiv:2206.14462v1, 29 June 2022, Conjecture A.3, (A.23), p. 37. The fixed v2 calls it B.3 and reports n=3,4,5,6, with coefficients for n=4,5 in (B.25)–(B.43).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+      "clause": "diagram-operators",
+      "conclusion": "Every planar matching has one coordinate, and relations outside these matchings have zero coefficients.",
+      "definitions": "The clockwise and anticlockwise R rotations in (4.26)–(4.27) yield the two port pairings. Generator words stack adjacent cup-cap diagrams, with a factor β for each closed component.",
+      "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Both side arcs are identity boundaries. Each u e selection contributes one u.",
+      "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+      "quantifiers": "All complex evaluations and every boundary coordinate.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen first state the same conjecture in arXiv:2206.14462v1, 29 June 2022, Conjecture A.3, (A.23), p. 37. The fixed v2 calls it B.3 and reports n=3,4,5,6, with coefficients for n=4,5 in (B.25)–(B.43).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+      "clause": "scalar-and-fixed-term",
+      "conclusion": "ponciniFixed is the transformed fixed term after extracting the spectral factor.",
+      "definitions": "Multiplying by uⁿ at x=u+u⁻¹ gives the two geometric sums in ponciniScalar. The extracted factor is u(β+2u)(2+βu).",
+      "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Use the conjectural equation (B.23), the transfer definition and Corollary 4.6. The auxiliary (B.24) prints a different u² scalar coefficient.",
+      "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+      "quantifiers": "At every n≥3 and every complex b,u.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen first state the same conjecture in arXiv:2206.14462v1, 29 June 2022, Conjecture A.3, (A.23), p. 37. The fixed v2 calls it B.3 and reports n=3,4,5,6, with coefficients for n=4,5 in (B.25)–(B.43).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+      "clause": "denominator",
+      "conclusion": "Independence of powers below the generic minimal degree gives a unique reduced common denominator in the u*=0 representation.",
+      "definitions": "ponciniDegree minimizes generic annihilator degree after clearing β-denominators. Polynomial.map evaluates each coefficient in β to test nonzero as a polynomial in u.",
+      "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "The polynomial has leading coefficient one and satisfies the collective root exclusion of (4.87).",
+      "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+      "quantifiers": "All complex roots b and all u in the identity defining the denominator.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen first state the same conjecture in arXiv:2206.14462v1, 29 June 2022, Conjecture A.3, (A.23), p. 37. The fixed v2 calls it B.3 and reports n=3,4,5,6, with coefficients for n=4,5 in (B.25)–(B.43).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+      "clause": "bounded-remainder",
+      "conclusion": "The identity detects every x-degree up to the cap since the highest x-degree gives a unique highest Laurent power under substitution.",
+      "definitions": "The h₀ power is i.val+1 and the homogenized monomial is u^(n−2−k)(1+u²)^k.",
+      "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "The coefficients are polynomials in β and the bounds use the central binomial coefficient.",
+      "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+      "quantifiers": "Every i and k in the indicated ranges and all complex u after denominator clearing.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen first state the same conjecture in arXiv:2206.14462v1, 29 June 2022, Conjecture A.3, (A.23), p. 37. The fixed v2 calls it B.3 and reports n=3,4,5,6, with coefficients for n=4,5 in (B.25)–(B.43).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=3 the spectral index is empty and the root condition forces f₃,₀=1. The cleared identities also include u=0 and roots of f, through polynomial evaluation.",
+      "clause": "uniqueness-and-root-condition",
+      "conclusion": "The full refined normalized identity, including both existence and uniqueness, is the conjecture.",
+      "definitions": "The root test excludes every common factor with the denominator over ℂ. Equality compares all diagram coordinates of (B.23).",
+      "dependencies": "Mathlib finite sums, quotient connectivity, complex numbers and polynomials. The official target elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "The denominator also satisfies its own reducedness test from (4.87).",
+      "nonvacuity": "The diagram algebra and all coordinate sums are defined for each n≥3. At n=3 the three generic powers 1,h₀,h₀² are independent, and the f=1 identity is among the paper's verified cases.",
+      "quantifiers": "For each n≥3, exactly one pair of the denominator and the full coefficient family.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen first state the same conjecture in arXiv:2206.14462v1, 29 June 2022, Conjecture A.3, (A.23), p. 37. The fixed v2 calls it B.3 and reports n=3,4,5,6, with coefficients for n=4,5 in (B.25)–(B.43).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "146f0ecfee0900b5abc6a4508d2583968f97d00f3fe532c88de3d7acdc86e417",
+  "repository": "lean4human/L4H-20261209-033948-1E46-PonciniRasmussenB3RefinedTransferDecomposition",
+  "reviewer_operation": "site-review-EcMNi5zpHEmTbaJcfUCVhzwmKzw8Sebj6y94P93CEME",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen English and Chinese statements preserve the generic size and parameters, transfer diagram, Hamiltonian, scalar term, fixed term, two power bounds, both root conditions, and uniqueness. The Lean target encodes them by injective homogenization and coefficient equality. The published support for B.3 is finite. The two fixed TrureTuring results concern zero-fugacity B.1 and tensor-model C.12.",
+  "source_digest": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5",
+  "target_id": "proposition"
+}
