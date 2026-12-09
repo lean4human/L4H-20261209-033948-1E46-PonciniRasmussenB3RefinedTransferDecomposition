@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-033948-1E46-PonciniRasmussenB3RefinedTransferDecomposition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does $\\widetilde T_n(x)$ admit a unique decomposition, for every $n\\ge3$, of the form\n$$\n\\widetilde T_n(x)=\n\\bigl[\\beta U_n(x/2)+2U_{n-1}(x/2)\\bigr]\\mathbf1_n\n+(\\beta^2+2\\beta x+4)\n\\left(x^{n-3}\\bigl[(\\beta-x)h_0+h_0^2\\bigr]\n+\\frac{1}{f_{n,0}(\\beta)}\\sum_{i=1}^{c_n-1}\\sum_{k=0}^{n-4}a_{i,k}(\\beta)x^k h_0^i\\right)?\n$$\nThe $a_{i,k}$ belong to $\\mathbb C[\\beta]$. At each complex root of $f_{n,0}$ at least one $a_{i,k}$ must be nonzero. For $n=3$ the inner sum is empty.\n\nThe monic $f_{n,0}$ is the common denominator in the $u^*=0$ clause of Conjecture 4.19. If $d$ is the degree of the generic minimal polynomial of $h_0$ and $[m]_z=\\sum_{j=0}^{m-1}z^j$, it is specified by\n$$\nT_n(u,\\beta)=(\\beta[n+1]_{u^2}+2u[n]_{u^2})\\mathbf1_n\n+\\frac{u(\\beta+2u)(2+\\beta u)}{f_{n,0}(\\beta)}\n\\sum_{i=1}^{d-1}b_i(u,\\beta)h_0^i,\n$$\nwhere $b_i\\in\\mathbb C[u,\\beta]$ and at each root $\\beta_r$ of $f_{n,0}$ at least one $b_i(u,\\beta_r)$ is nonzero as a polynomial in $u$.",
+          "title": "Poncini–Rasmussen Conjecture B.3 on the refined Temperley–Lieb transfer decomposition",
+          "value": "This would identify the first terms in the crossing-symmetric spectral variable and specify a unique normalized remainder in powers of the standard Hamiltonian."
+        },
+        "zh": {
+          "statement": "对每个 $n\\ge3$，$\\widetilde T_n(x)$ 是否具有下列形式的唯一分解？\n$$\n\\widetilde T_n(x)=\n\\bigl[\\beta U_n(x/2)+2U_{n-1}(x/2)\\bigr]\\mathbf1_n\n+(\\beta^2+2\\beta x+4)\n\\left(x^{n-3}\\bigl[(\\beta-x)h_0+h_0^2\\bigr]\n+\\frac{1}{f_{n,0}(\\beta)}\\sum_{i=1}^{c_n-1}\\sum_{k=0}^{n-4}a_{i,k}(\\beta)x^k h_0^i\\right).\n$$\n各 $a_{i,k}$ 均属于 $\\mathbb C[\\beta]$。对于 $f_{n,0}$ 的每个复根，至少一个 $a_{i,k}$ 在该点非零。当 $n=3$ 时内层和为空。\n\n这里的首一多项式 $f_{n,0}$ 为猜想 4.19 中 $u^*=0$ 一支的公共分母。设 $d$ 为 $h_0$ 在不定参数下的最小多项式次数，且 $[m]_z=\\sum_{j=0}^{m-1}z^j$。该分母由下式确定\n$$\nT_n(u,\\beta)=(\\beta[n+1]_{u^2}+2u[n]_{u^2})\\mathbf1_n\n+\\frac{u(\\beta+2u)(2+\\beta u)}{f_{n,0}(\\beta)}\n\\sum_{i=1}^{d-1}b_i(u,\\beta)h_0^i,\n$$\n其中 $b_i\\in\\mathbb C[u,\\beta]$，且对 $f_{n,0}$ 的每个根 $\\beta_r$，至少一个 $b_i(u,\\beta_r)$ 作为 $u$ 的多项式非零。",
+          "title": "Poncini–Rasmussen 猜想 B.3（Temperley–Lieb 转移算子的精细分解）",
+          "value": "该猜想确定交叉对称谱变量下的首项，并要求以标准哈密顿量的幂表示的余项具有唯一的归一化形式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Xavier Poncini",
+          "Jørgen Rasmussen"
+        ],
+        "locator": "Appendix B.3, pp. 38–39, Conjecture B.3, (B.23) and its denominator and root condition.",
+        "path": "README.md",
+        "prior_credit": "Poncini and Rasmussen state (B.23) and report verifying it for n = 3, 4, 5, 6. They list the coefficients for n = 4 and 5 in (B.25)–(B.43).",
+        "revision": "a5fb9d00672e771bbc42b5e312d14210360dd7a4",
+        "sha256": "c39980f02ded76013727354ab1fa674746806c0c85668aa9aec8e25d8002c1a5"
+      },
+      "state": "preparing",
+      "target_digest": "5246e421a50f34ae28b1941e669337febe4a79f79c89f187fa7317777362237d"
+    }
+  }
 }
